@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+llama-index
+llama-index-vector-stores-chroma
+llama-index-embeddings-huggingface
+chromadb
+pypdf
+python-dateutil
